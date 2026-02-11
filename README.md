@@ -20,7 +20,7 @@ This project is being built from scratch using **DearPyGui** and low-level Windo
 
 *(Screenshot from current development stage)*
 
-![TaskManager++ Preview](assets/preview.png)
+![TaskManager++ Preview](core/ui/assets/preview/preview.png)
 
 ---
 
